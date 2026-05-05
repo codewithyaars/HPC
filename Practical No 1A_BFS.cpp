@@ -3,7 +3,6 @@
 #include<queue>
 using namespace std;
 
-
 class node
 {
    public:
@@ -25,12 +24,9 @@ class Breadthfs
 
 
 node *insert(node *root, int data)
-// inserts a node in tree
 {
-
 	if(!root)
 	{
-		
 		root=new node;
 		root->left=NULL;
 		root->right=NULL;
@@ -43,13 +39,11 @@ node *insert(node *root, int data)
 	
 	while(!q.empty())
 	{
-
 		node *temp=q.front();
 		q.pop();
 	
 		if(temp->left==NULL)
 		{
-			
 			temp->left=new node;
 			temp->left->left=NULL;
 			temp->left->right=NULL;
